@@ -1,6 +1,6 @@
 {
   "cursors": {
-    "newestScannedId": "1576931377277042809",
+    "newestScannedId": "1578769396548112464",
     "oldestScannedId": "1305939645917565029",
     "backfillComplete": true
   },
@@ -1504,6 +1504,38 @@
       "tags": [
         "on-sale",
         "under-10",
+        "co-op",
+        "online-multiplayer"
+      ]
+    },
+    "app:1088090": {
+      "kind": "app",
+      "id": 1088090,
+      "name": "Day of Dragons",
+      "url": "https://store.steampowered.com/app/1088090/",
+      "status": "priced",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1088090/header.jpg?t=1780933791",
+      "description": "Day of Dragons is an online creature survival game set in a large, beautiful, sandbox open world with multiple biomes and distinct creatures. Rule the world as one of several dragon species, or play as an elemental.",
+      "price": {
+        "current": 1331,
+        "original": 2049,
+        "discount": 35,
+        "currency": "EUR",
+        "lowestSeen": 1331,
+        "checkedAt": "2026-12-05T14:01:16.655Z"
+      },
+      "mentions": [
+        {
+          "userId": "1177970658571993218",
+          "username": "zeroaim0276",
+          "messageId": "1578769396548112464",
+          "at": "2026-12-05T13:45:56.254000+00:00"
+        }
+      ],
+      "threadId": "1578773257891356825",
+      "starterMessageId": "1578773257891356825",
+      "tags": [
+        "on-sale",
         "co-op",
         "online-multiplayer"
       ]
