@@ -612,12 +612,12 @@
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3124540/2d55092d45b1784dcc7cb0ba6ad3f919e62eb5d0/header.jpg?t=1787841818",
       "description": "Yee-haw, Cowboys! Team up in this chaotic 1-4 player co-op shooter. Journey to the Far Far West to blast monsters, sling spells, complete missions, and collect bounties. Work as a team to get in, get paid and get out (mostly) alive.",
       "price": {
-        "current": 1999,
+        "current": 1599,
         "original": 1999,
-        "discount": 0,
+        "discount": 20,
         "currency": "EUR",
         "lowestSeen": 1599,
-        "checkedAt": "2026-11-05T14:01:40.543Z"
+        "checkedAt": "2026-12-07T18:01:15.017Z"
       },
       "mentions": [
         {
@@ -833,12 +833,12 @@
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909110/header.jpg?t=1772607251",
       "description": "Venture forth as part of a specialized team of fellow players tasked with retrieving classified materials, evading the black goo virus, and the nightmarish entities it has spawned. With time running out before the US government initiates a devastating nuclear strike to contain the spreading menace.",
       "price": {
-        "current": 689,
+        "current": 516,
         "original": 689,
-        "discount": 0,
+        "discount": 25,
         "currency": "EUR",
         "lowestSeen": 82,
-        "checkedAt": "2026-11-02T18:01:20.581Z"
+        "checkedAt": "2026-12-07T18:01:20.257Z"
       },
       "mentions": [
         {
@@ -1318,12 +1318,12 @@
       "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1787740093",
       "description": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..",
       "price": {
-        "current": 2549,
+        "current": 1529,
         "original": 2549,
-        "discount": 0,
+        "discount": 40,
         "currency": "EUR",
-        "lowestSeen": 2549,
-        "checkedAt": "2026-10-13T08:02:37.374Z"
+        "lowestSeen": 1529,
+        "checkedAt": "2026-12-07T18:01:25.976Z"
       },
       "mentions": [
         {
