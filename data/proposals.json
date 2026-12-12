@@ -193,12 +193,12 @@
         "singleplayer"
       ],
       "price": {
-        "current": 1299,
+        "current": 1999,
         "original": 1999,
-        "discount": 35,
+        "discount": 0,
         "currency": "EUR",
         "lowestSeen": 1299,
-        "checkedAt": "2026-11-28T18:01:35.565Z"
+        "checkedAt": "2026-12-12T18:01:41.458Z"
       }
     },
     "app:4069520": {
