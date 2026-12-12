@@ -1,8 +1,14 @@
 {
-  "lastRun": "2026-12-12T21:01:56.413Z",
-  "success": true,
+  "lastRun": "2026-12-12T22:01:51.081Z",
+  "success": false,
   "postsCount": 0,
   "sourcesCount": 1,
-  "errors": [],
-  "nextRun": "2026-12-12T22:01:56.413Z"
+  "errors": [
+    {
+      "source": "steam_2073850",
+      "message": "[fetchGameNews(THE FINALS)] Failed after 3 attempts: Status code 403",
+      "time": "2026-12-12T22:01:51.081Z"
+    }
+  ],
+  "nextRun": "2026-12-12T23:01:51.081Z"
 }
