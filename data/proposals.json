@@ -1,6 +1,6 @@
 {
   "cursors": {
-    "newestScannedId": "1584541524560183428",
+    "newestScannedId": "1584647699637076161",
     "oldestScannedId": "1305939645917565029",
     "backfillComplete": true
   },
@@ -1568,6 +1568,38 @@
       "starterMessageId": "1582472751619383440",
       "tags": [
         "co-op",
+        "online-multiplayer"
+      ]
+    },
+    "app:4929280": {
+      "kind": "app",
+      "id": 4929280,
+      "name": "Act Normal",
+      "url": "https://store.steampowered.com/app/4929280/",
+      "status": "priced",
+      "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797798110",
+      "description": "Everyone looks like an NPC. Some of them are players. Blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. Just remember one thing: Act Normal.",
+      "price": {
+        "current": 495,
+        "original": 619,
+        "discount": 20,
+        "currency": "EUR",
+        "lowestSeen": 495,
+        "checkedAt": "2026-12-21T20:01:29.011Z"
+      },
+      "mentions": [
+        {
+          "userId": "202727571648020480",
+          "username": "sollace4781t",
+          "messageId": "1584647699637076161",
+          "at": "2026-12-21T19:04:12.924000+00:00"
+        }
+      ],
+      "threadId": "1584662112611991646",
+      "starterMessageId": "1584662112611991646",
+      "tags": [
+        "on-sale",
+        "under-10",
         "online-multiplayer"
       ]
     }
